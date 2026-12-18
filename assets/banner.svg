@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141b33"/>
+      <stop offset="100%" stop-color="#1d1135"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="200" cy="80" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;110;80" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="240" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Session Replay Timeline Bar (Bottom Background) -->
+  <g transform="translate(80, 258)" opacity="0.85">
+    <rect x="0" y="0" width="1040" height="6" rx="3" fill="#1e293b"/>
+    <rect x="0" y="0" width="320" height="6" rx="3" fill="url(#accentGrad)">
+      <animate attributeName="width" values="120;980;120" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Playhead Dot -->
+    <circle cx="120" cy="3" r="7" fill="#38bdf8" stroke="#0b1021" stroke-width="2">
+      <animate attributeName="cx" values="120;980;120" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Event Markers -->
+    <circle cx="260" cy="3" r="3.5" fill="#f472b6"/>
+    <circle cx="520" cy="3" r="3.5" fill="#34d399"/>
+    <circle cx="760" cy="3" r="3.5" fill="#fbbf24"/>
+    <circle cx="910" cy="3" r="3.5" fill="#f87171"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g transform="translate(80, 95)">
+    <rect x="0" y="-34" width="185" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="16" cy="-21" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="28" y="-16" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0" letter-spacing="0.8">DOM RECORDING &amp; REPLAY</text>
+
+    <text x="0" y="34" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Digital Session Replay
+    </text>
+    <text x="0" y="74" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for User Journey Diagnostics,
+    </text>
+    <text x="0" y="102" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="400" fill="#94a3b8">
+      DOM Playback, Network Waterfalls, PII Masking &amp; Frustration Signal Detection
+    </text>
+  </g>
+</svg>
