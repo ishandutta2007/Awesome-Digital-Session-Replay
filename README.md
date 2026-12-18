@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Session Replay](https://dynatrace.com)**  
-
-  Enterprise 4K-fidelity session replay solution integrated into Dynatrace DEM that links visual user playback directly to backend distributed traces, code-level errors, and AI root-cause diagnostics.
-
-
-
-- **[FullStory](https://fullstory.com)**  
-
-  Behavioral data and digital experience platform featuring high-accuracy DOM session replay, omni-search across user actions, frustration signal alerts, and conversion funnel analysis.
-
-
-
-- **[LogRocket](https://logrocket.com)**  
-
-  Developer-focused session replay and frontend monitoring platform combining pixel-perfect video playback with network request/response logs, Redux/Vuex state diffs, and JS stack traces.
-
-
-
-- **[Hotjar (by Contentsquare)](https://hotjar.com)**  
-
-  Popular user behavior insights tool providing intuitive session recordings, click/scroll heatmaps, rage-click filters, and contextual user feedback widgets.
-
-
-
-- **[Contentsquare](https://contentsquare.com)**  
-
-  Enterprise digital experience analytics platform pairing visual session replay with zone-based revenue heatmaps, journey analysis, and automated struggle scoring.
-
-
-
-- **[Microsoft Clarity](https://microsoft.com)**  
-
-  Free, high-scale behavioral analytics and session recording service offering instant DOM playback, heatmaps, dead-click/rage-click insights, and Google Analytics integration.
-
-
-
-- **[Quantum Metric](https://quantummetric.com)**  
-
-  Continuous product design platform connecting session replay directly to real-time revenue impact, API failures, and mobile/web UX friction metrics.
-
-
-
-- **[Glassbox](https://glassbox.com)**  
-
-  Enterprise session replay and customer experience intelligence suite capturing web and native mobile app gestures, struggle patterns, and compliance-ready audit trails.
-
-
-
-- **[Sentry Session Replay](https://sentry.io)**  
-
-  Developer-centric replay tool embedded inside Sentry that records video-like DOM reproductions of errors and performance bottlenecks alongside network waterfalls and breadcrumbs.
-
-
-
-- **[PostHog Session Replay](https://posthog.com)**  
-
-  Cloud-hosted and open-core product analytics suite uniting session recordings with console logs, network performance timing, feature flags, and event funnels.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Dynatrace Session Replay](https://dynatrace.com)** | Enterprise 4K-fidelity session replay solution integrated into Dynatrace DEM that links visual user playback directly to backend distributed traces, code-level errors, and AI root-cause diagnostics. | **$0.0045 per session replay** (~$4.50 per 1,000 sessions) | **15-day free trial** with full platform access (no permanent free tier; standard trial usage limits apply). |
+| **[FullStory](https://fullstory.com)** | Behavioral data and digital experience platform featuring high-accuracy DOM session replay, omni-search across user actions, frustration signal alerts, and conversion funnel analysis. | **Custom quote** (Business/Advanced/Enterprise tiers based on session volume) | **Free forever:** up to **30,000 sessions/month**, **10 users**, **5,000 server-side events/month**, and **1-year data retention**. |
+| **[LogRocket](https://logrocket.com)** | Developer-focused session replay and frontend monitoring platform combining pixel-perfect video playback with network request/response logs, Redux/Vuex state diffs, and JS stack traces. | **$83/month** (Core plan, billed annually for 10,000 sessions/month) | **Free forever:** **1,000 recorded sessions/month** and **1-month data retention** (plus 14-day free trial on paid tiers). |
+| **[Hotjar (by Contentsquare)](https://hotjar.com)** | Popular user behavior insights tool providing intuitive session recordings, click/scroll heatmaps, rage-click filters, and contextual user feedback widgets. | **$39/month** billed annually ($49/month monthly; Growth plan starting at 7,000 sessions/month) | **Free forever:** up to **200,000 monthly sessions** tracked, **10,000 session replays/month** (5% cap), **100 survey responses/month**, and **1-month data retention**. |
+| **[Contentsquare](https://contentsquare.com)** | Enterprise digital experience analytics platform pairing visual session replay with zone-based revenue heatmaps, journey analysis, and automated struggle scoring. | **$39–$40+/month** billed annually ($49/month monthly; Growth plan) | **Free forever:** up to **200,000 monthly sessions**, **~10,000 session replays/month**, **1 project**, unlimited users, and **1-month data retention** (plus 14–15 day Growth trial). |
+| **[Microsoft Clarity](https://microsoft.com)** | Free, high-scale behavioral analytics and session recording service offering instant DOM playback, heatmaps, dead-click/rage-click insights, and Google Analytics integration. | **$0/month** (100% free; no paid tiers) | **Free forever:** up to **100,000 sessions/project/day**, **unlimited** projects/team members/heatmaps, and **90-day data retention**. |
+| **[Quantum Metric](https://quantummetric.com)** | Continuous product design platform connecting session replay directly to real-time revenue impact, API failures, and mobile/web UX friction metrics. | **~$25,000/year** (estimated enterprise base pricing) | **30-day evaluation trial** (sales-gated PoC) restricted to **1 digital property**; no permanent free tier. |
+| **[Glassbox](https://glassbox.com)** | Enterprise session replay and customer experience intelligence suite capturing web and native mobile app gestures, struggle patterns, and compliance-ready audit trails. | **~$200,000+/year** (median enterprise ACV; entry packages ~2M–3M sessions/month) | **Sales-gated PoC trial only** after demo (no self-serve free trial or permanent free tier). |
+| **[Sentry Session Replay](https://sentry.io)** | Developer-centric replay tool embedded inside Sentry that records video-like DOM reproductions of errors and performance bottlenecks alongside network waterfalls and breadcrumbs. | **$26/month** billed annually ($29/month monthly; Team plan + $0.00375 per extra replay) | **Free forever (Developer plan):** **50 session replays/month**, **5,000 errors/month**, and **1 user** (hard cap, no overages). |
+| **[PostHog Session Replay](https://posthog.com)** | Cloud-hosted and open-core product analytics suite uniting session recordings with console logs, network performance timing, feature flags, and event funnels. | **$0.0050 per web recording** (5k–15k/mo) / **$0.0100 per mobile recording** (2.5k–15k/mo) | **Free forever:** **5,000 web recordings/month** and **2,500 mobile recordings/month** ($0 base fee). |
 
 
 
